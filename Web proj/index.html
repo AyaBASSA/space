@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Planets</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Raleway", sans-serif}
+
+body, html {
+  height: 100%;
+  line-height: 1.8;
+  font-family: "Comic Sans MS", cursive, sans-serif; /* Change the font family */
+
+}
+
+.center-img {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+.w3-card {
+
+    border: 2px solid white;}
+
+  
+.w3-quarter img {
+  transition: transform 0.5s ease;
+}
+
+.w3-quarter img:hover {
+  transform: translate(-10px, -10px); /* يمكنك تعديل القيم هنا حسب الحركة التي تريدها */
+}
+
+
+/* Full height image header */
+.bgimg-1 {
+  background-position: center;
+  background-size: cover;
+  background-image: url("K.jpg");
+  min-height: 100%;
+}
+
+.w3-quarter p {
+  background-color: rgba(255, 255, 255, 0.8); /* White with 80% opacity */
+  padding: 20px; /* Adjust padding as needed */
+  border-radius: 20px; /* Round the corners */
+
+}
+
+
+.w3-bar .w3-button {
+  padding: 16px;
+}
+
+
+#about {
+    background-image: url('planet/R.gif'); /* استبدال 'path/to/your/image.jpg' بمسار الصورة الفعلي */
+    background-size: cover;
+               background-attachment: fixed;
+
+
+    background-color: rgb(0, 0, 0);
+    background-position: center; /* تحديد موقع الصورة في العنصر */
+    padding: 128px 16px;
+    /*background-color: rgba(255, 255, 255, 0.7); /* خلفية بيضاء شفافة */
+      padding: 20px; /* تباعد داخلي */
+      border-radius: 10px; 
+  }
+
+
+  #team{
+
+    background-color: rgb(0, 0, 0);
+
+    
+
+    .w3-container,
+  .w3-opacity,
+  .w3-button {
+    color: yellow;}
+  
+  }
+
+
+  .card {
+    border: 2px solid blue; /* لون الحدود الأزرق */
+    background-color: #53b560; /* الخلفية بلون بني فاتح */
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    overflow: hidden; /* لضمان عرض الحواف المستديرة */
+  }
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 10px;
+  }
+
+  .w3-bar {
+  background-color: #a047a4;
+}
+  
+
+</style>
+
+
+</head>
+<body>
+
+<!-- Navbar (sit on top) -->
+<div class="w3-top">
+  <div class="w3-bar  w3-card" id="myNavbar">
+    <a href="#home" class="w3-bar-item w3-button w3-wide">
+      <i class="fas fa-user-astronaut"></i>
+
+  </a>
+      <!-- Right-sided navbar links -->
+    <div class="w3-right w3-hide-small">
+      <a href="#about" class="w3-bar-item w3-button"><i class="fas fa-globe"></i> Solar System</a>
+      <a href="#team" class="w3-bar-item w3-button"><i class="fas fa-sun"></i> Sun</a>
+      <a href="#work" class="w3-bar-item w3-button"><i class="fas fa-globe-americas"></i> Earth</a>
+      <a href="#contact" class="w3-bar-item w3-button"><i class="fas fa-chalkboard-teacher"></i> Educators</a>
+    </div>
+    <!-- Hide right-floated links on small screens and replace them with a menu icon -->
+    <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+</div>
+
+
+<!-- Sidebar on small screens when clicking the menu icon -->
+<nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">Close ×</a>
+  <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button">Solar System</a>
+  <a href="#team" onclick="w3_close()" class="w3-bar-item w3-button">Sun</a>
+  <a href="#work" onclick="w3_close()" class="w3-bar-item w3-button">Earth</a>
+  <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button">Edioators</a>
+</nav>
+
+<!-- Header with full-height image -->
+<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
+
+  
+  
+  <div class="clearfix"></div>
+  <div class="w3-display-left w3-text-white" style="padding:48px">
+    <span class="w3-jumbo w3-hide-small">Let's go....</span><br>
+    <span class="w3-xxlarge w3-hide-large w3-hide-medium">Start something that matters</span><br>
+    <span class="w3-large"><i class="fa fa-space-shuttle"></i>  on a journey to space !!</span>
+    <p><a href="#about" class="w3-button w3-white w3-padding-large w3-large w3-margin-top w3-opacity w3-hover-opacity-off">Learn more and start today</a></p>
+  </div> 
+  <div class="w3-display-bottomleft w3-text-grey w3-large" style="padding:24px 48px">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+</header>
+
+<!-- PLanet Section -->
+<div class="w3-container"  style="padding: 128px 16px" id="about">
+
+  <img src="Sun.png" class="w3-left" style="width: 200px; margin-left: 20px; margin-bottom: 20px;">
+
+  <h3 class="w3-center" style="color: white; font-family: Arial;">Lets Learn planets</h3>
+<p class="w3-center w3-large" style="color: white; font-family: Arial;">Our solar System planets </p>
+
+  <div class="w3-row-padding w3-center" style="margin-top:64px">
+    <div class="w3-quarter">
+      <img src="planets-01.gif" alt="Mercury Image" class="w3-margin-bottom w3-jumbo w3-center" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Mercury</p>
+     <!--- <p>Mercury is the smallest planet in our solar system. It’s just a little bigger than Earth’s Moon. Mercury itself, though, doesn’t have any moons. It is the closest planet to the Sun, but it’s actually not the hottest. Venus is hotter. Along with Venus, Earth, and Mars, Mercury is one of the rocky planets. It has a solid surface that is covered with craters. Instead of an atmosphere, Mercury possesses a thin exosphere made up of atoms blasted off the surface by the solar wind and striking meteoroids.</p>
+    -->
+    <img src="planet/p5.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+
+  </div>
+    <div class="w3-quarter">
+      <img src="planets-02.gif" alt="Venus Image" class="w3-margin-bottom w3-jumbo w3-center  w3-span" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Venus</p>
+      <img src="planet/p3.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+    <div class="w3-quarter">
+      <img src="planets-03.gif" alt="Earth Image" class="w3-margin-bottom w3-jumbo w3-center w3-hover-zoom" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Earth</p>
+      <img src="planet/p7.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+    <div class="w3-quarter">
+      <img src="planets-04.gif" alt="Mars Image" class="w3-margin-bottom w3-jumbo w3-center" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Mars</p>
+      <img src="planet/p2.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+  </div>
+
+  <div class="w3-row-padding w3-center" style="margin-top:64px">
+    <div class="w3-quarter">
+      <img src="planets-05.gif" alt="Jupiter Image" class="w3-margin-bottom w3-jumbo w3-center" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Jupiter</p>
+      <img src="planet/p6.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+    <div class="w3-quarter">
+      <img src="planets-06.gif" alt="Saturn Image" class="w3-margin-bottom w3-jumbo w3-center" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Saturn</p>
+      <img src="planet/p8.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+    <div class="w3-quarter">
+      <img src="planets-07.gif" alt="Uranus Image" class="w3-margin-bottom w3-jumbo w3-center" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Uranus</p>
+      <img src="planet/p1.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+    <div class="w3-quarter">
+      <img src="planets-08.gif" alt="Neptune Image" class="w3-margin-bottom w3-jumbo w3-center" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+      <p class="w3-large">Neptune</p>
+      <img src="planet/p4.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+
+    </div>
+     
+<div class="w3-container w3-center w3-padding-32">
+  <p></p> 
+
+  <p></p> 
+  <button class="w3-button w3-white w3-round-large" style="float: right;" onclick="location.href='page2.html'">More About Solar System !</button>
+
+</div>
+  </div>
+</div>
+
+
+
+
+
+<!-- Sun Section -->
+<div class="w3-container" style="padding:128px 16px" id="team">
+
+  <img src="Sun.jpg" class="w3-right w3-hover-opacity " style="width: 200px; margin-left: 20px; margin-bottom: 20px;">
+
+  <h3 class="w3-center w3-text-white">The Sun !</h3>
+  <p class="w3-center w3-large w3-text-white">We see it every day in the sky. Our Sun is a burning ball of superheated gas. Even though it’s 93 million miles (149.6 million kilometers) away, we can feel its heat and light on Earth.</p>
+  <div class="w3-row-padding " style="margin-top:64px">
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="w3-card">
+        <img src="suuu.jpg" alt="John" style="width:100%" class="w3-hover-opacity">
+        <div class="w3-container">
+          <h3>Energy Source</h3>
+          <p class="w3-opacity"></p>
+          <p> The sun is a primary source of energy on Earth. Plants use a process called photosynthesis to convert sunlight into energy they use for growth and development.          </p>
+          <p><button class="w3-button w3-light-grey w3-block"><i class="fas fa-arrow-right"></i> Learn More</button></p>
+        </div>
+      </div>
+    </div>
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="w3-card">
+        <img src="Sun.jpg" alt="Jane" style="width:100%" class="w3-hover-opacity">
+        <div class="w3-container">
+          <h3>Size of the Sun</h3>
+          <p class="w3-opacity"></p>
+          <p>Despite appearing small in the sky, the sun is actually incredibly huge. More than a million Earths could fit inside the sun! It has a diameter of about 1.4 million kilometers (870,000 miles)          </p>
+          <p><button class="w3-button w3-light-grey w3-block"><i class="fas fa-arrow-right"></i> Learn More</button></p>
+        </div>
+      </div>
+    </div>
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="w3-card">
+        <img src="Sun-Png-205.png" alt="Mike" style="width:100%" class="w3-hover-opacity">
+        <div class="w3-container">
+          <h3>Solar Power</h3>
+          <p class="w3-opacity"></p>
+          <p>Sunlight can be used to generate electricity through solar cells. This clean, environmentally friendly technology helps to protect the environment and conserve energy.          </p>
+          <p><button class="w3-button w3-light-grey w3-block"><i class="fas fa-arrow-right"></i> Learn More</button></p>
+        </div>
+      </div>
+    </div>
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="w3-card">
+        <img src="E8c6AqxTE.png" alt="Dan" style="width:100% " class="w3-hover-opacity">
+        <div class="w3-container">
+          <h3>Solar Flares</h3>
+          <p class="w3-opacity"></p>
+          <p> Solar flares occur when the sun releases large amounts of energy and particles into space. These flares can affect communication networks and navigation systems on Earth.          </p>
+          <p><button class="w3-button w3-light-grey w3-block"><i class="fas fa-arrow-right"></i> Learn More</button></p>
+        </div>
+      </div>
+    </div>
+    <div class="w3-container w3-center w3-padding-32">
+      <p></p> 
+    
+      <p></p> 
+      <button class="w3-button w3-white w3-round-large" style="float: right;" onclick="location.href='page3.html'">More About Sun !</button>
+    
+    </div>
+  </div>
+</div>
+
+
+
+<div class="w3-container w3-row w3-center w3-dark-grey w3-padding-64">
+  <h3 class="w3-center w3-text-white"><i class="fas fa-sun"></i>  "Key Numerical Facts About the Sun"</h3>
+    <br><br>
+
+  <div class="w3-quarter">
+    <span class="w3-xlarge"> 1.989 × 10^30 kilograms.</span>
+    <br>The solar mass
+  </div>
+  <div class="w3-quarter">
+    <span class="w3-xlarge"> 1.41 grams per cubic centimeter</span>
+    <br> average density
+  </div>
+  <div class="w3-quarter">
+    <span class="w3-xlarge"> 4.6 billion years,</span>
+    <br>age of the Sun
+  </div>
+  <div class="w3-quarter">
+    <span class="w3-xlarge">695,700 kilometers.</span>
+    <br>The solar radius
+  </div>
+  
+</div>
+
+
+<div class="w3-container" style="padding:128px 16px" id="work">
+  <h3 class="w3-center"> The Earth</h3>
+  <p class="w3-center w3-large"></p>
+
+  <div class="w3-row-padding" style="margin-top:64px">
+    <div class="w3-col l3 m6">
+      <img src="earth-earth-day.gif" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A microphone">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="earth3.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A phone">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="earth4.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="A drone">
+    </div>
+    <div class="w3-col l3 m6">
+      <img src="earth6.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Soundbox">
+    </div>
+  </div>
+
+  <div class="w3-row-padding w3-section">
+    <div class="w3-col l3 m6">
+      <div class="card" >
+        <p>Once upon a time, in the vast blue sky, there was a planet called Earth, and it felt joyous because it was the planet of life. Every day, the sun rose with its warm light, and the Earth teemed with beauty and diversity. Animals lived in harmony, and children reveled in the wonders of nature. Earth was happy, for it was a home to life, beauty, and peace.
+
+        </p>
+        </div>
+    </div>
+    <div class="w3-col l3 m6">
+      <div class="card">
+        <p>In moments of joy, the Earth pulsates with life and activity, as humans care for the environment and preserve its cleanliness. But in sorrow, the Earth suffers from pollution and neglect, leading to the plight of animals and plants, especially children who bear the brunt of pollution on their health and lives. Let's take care of our planet and preserve it, so we can give future generations a clean, green planet they can enjoy.</p>
+        </div>
+    </div>
+    <div class="w3-col l3 m6">
+      <div class="card">
+      <p>Weather is what we experience every day around us. When it rains, plants and trees drink the water to grow. The wind is the moving air that helps us feel refreshed. On hot days, the sun warms the ground and makes us feel warm. Sometimes, we hear the sound of thunder and see lightning lighting up the sky. Lightning is a spark in the sky, and thunder is the sound that comes after it. All these weather conditions are part of what makes our world full of life and movement.</p>  
+      </div>
+    </div>
+    <div class="w3-col l3 m6">
+      <div class="card" >
+        <p>On planet Earth, there was great sadness due to the many factories that polluted the environment. Animals and plants felt sorrow because their homes had become dirty and unsuitable to live in. But when the children decided to work together to clean up the place and plant trees, joy and beauty returned to their planet. Since then, they promised to take care of the environment to protect their beautiful planet.
+
+        </p>
+      </div>
+    </div>
+</div>
+
+</div>
+
+<!-- Modal for full size images on click-->
+<div id="modal01" class="w3-modal w3-black" onclick="this.style.display='none'">
+  <span class="w3-button w3-xxlarge w3-black w3-padding-large w3-display-topright" title="Close Modal Image">×</span>
+  <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
+    <img id="img01" class="w3-image">
+    <p id="caption" class="w3-opacity w3-large"></p>
+  </div>
+</div>
+
+
+
+<div class="w3-container w3-black w3-padding-64">
+  <div class="w3-row-padding">
+    <div class="w3-col m6">
+      <h3>Our Earth.</h3>
+      <p>Planet Earth is our only known home in the universe that supports life.</p>
+      <p> With 70% of its surface covered by water, it's a vital resource for all living beings.
+         However, land also plays a crucial role, providing habitats, agriculture, and civilizations. 
+        The balance of water and land on Earth's surface contributes to maintaining diverse environments and ensuring the sustainability of life on the planet.</p>
+    </div>
+    <div class="w3-col m6">
+      <p class="w3-wide"><i class="fa fa-camera w3-margin-right"></i>Water</p>
+      <div class="w3-green">
+        <div class="w3-container w3-dark-grey w3-center" style="width:71%">71%</div>
+      </div>
+      <p class="w3-wide"><i class="fa fa-desktop w3-margin-right"></i>land</p>
+      <div class="w3-blue">
+        <div class="w3-container w3-dark-grey w3-center" style="width:29%">29%</div>
+      </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="w3-container w3-white" style="padding:128px 16px" id="contact">
+  <img src="hmm-what.gif" class="w3-right" style="width: 200px; margin-left: 20px; margin-bottom: 20px;">
+
+  <h3 class="w3-center">Lets play ! </h3>
+  <p class="w3-center w3-large">to test how much you've benefited from learning about planets.</p>
+  <div class="center-img">
+    <a href="page.html">
+        <img src="OIP.jpg" style="width: 200px; margin-left: 20px; margin-bottom: 20px;" alt="صورة">
+    </a>
+</div>
+</div>
+
+
+ 
+<script>
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+}
+
+
+// Toggle between showing and hiding the sidebar when clicking the menu icon
+var mySidebar = document.getElementById("mySidebar");
+
+function w3_open() {
+  if (mySidebar.style.display === 'block') {
+    mySidebar.style.display = 'none';
+  } else {
+    mySidebar.style.display = 'block';
+  }
+}
+
+// Close the sidebar with the close button
+function w3_close() {
+    mySidebar.style.display = "none";
+}
+
+
+
+
+// تعريف دالة لزيادة حجم الصورة عند وضع الماوس عليها
+function zoomIn(element) {
+  // تطبيق تحويل الحجم لتكبير الصورة
+  element.style.transform = "scale(3.1)";
+}
+
+// تعريف دالة لإعادة الصورة إلى الحجم الأصلي عند إزالة الماوس عنها
+function zoomOut(element) {
+  // إعادة تحويل الحجم للصورة لحجمها الأصلي
+  element.style.transform = "scale(1)";
+}
+</script>
+
+</body>
+</html>
